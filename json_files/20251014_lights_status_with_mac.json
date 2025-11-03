@@ -1,0 +1,2311 @@
+{
+  "summary": {
+    "log_file": "smc-20251014.log",
+    "gateways": 1,
+    "total_devices": 8,
+    "schedules_found": 2,
+    "status_records": 74
+  },
+  "gateway_devices": {
+    "9c65f96bdeee": [
+      "00124b0021b0cf6f",
+      "00124b002a468815",
+      "00124b0021b0cdf1",
+      "00124b0021b0ccf8",
+      "00124b0021b0cca2",
+      "00124b0021b0cf22",
+      "00124b002a4687fe",
+      "00124b002a468ad7"
+    ]
+  },
+  "schedules": [
+    {
+      "rule_id": 2006,
+      "rqi": "74b2db24-efa8-49df-9fa3-b1387c08c201",
+      "gateway_mac": "9c65f96bdeee",
+      "schedule_type": "SetGWScene",
+      "schedule_cron": "00 30 17 ? * SUN,MON,TUE,WED,THU,FRI,SAT *",
+      "execute_actions": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "action": "ON",
+          "action_bool": true
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "action": "ON",
+          "action_bool": true
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "action": "ON",
+          "action_bool": true
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "action": "ON",
+          "action_bool": true
+        }
+      ]
+    },
+    {
+      "rule_id": 2007,
+      "rqi": "0113ee19-fb5e-439f-a360-94b2de81a7d6",
+      "gateway_mac": "9c65f96bdeee",
+      "schedule_type": "SetGWScene",
+      "schedule_cron": "00 30 06 ? * SUN,MON,TUE,WED,THU,FRI,SAT *",
+      "execute_actions": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "action": "OFF",
+          "action_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "action": "OFF",
+          "action_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "action": "OFF",
+          "action_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "action": "OFF",
+          "action_bool": false
+        }
+      ]
+    }
+  ],
+  "relay_status_history": [
+    {
+      "timestamp": "2025-10-14T07:14:59",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:15:22",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:15:23",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:15:26",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:15:33",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:15:40",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:25:17",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:35:19",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:45:18",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T07:55:20",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:05:21",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:15:22",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:25:22",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:35:25",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:45:24",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T08:55:26",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:05:26",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:15:26",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:25:28",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:35:28",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:45:28",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T09:55:29",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:05:31",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:15:35",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:25:36",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:35:36",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:45:37",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T10:55:38",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:05:41",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:15:42",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:25:43",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:35:44",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:45:46",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T11:55:46",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:05:47",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:15:47",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:25:49",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:35:49",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:45:51",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T12:55:54",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:05:55",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:15:58",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:25:58",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:35:59",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:46:00",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T13:56:08",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:06:06",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:16:07",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:26:08",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:36:10",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:46:11",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T14:56:11",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:06:13",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:16:13",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:26:16",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:36:17",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:46:19",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T15:56:21",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:06:21",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:16:22",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:26:23",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:36:24",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:46:23",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T16:56:24",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:06:26",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:16:27",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:26:29",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:30:01",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:30:01",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:30:03",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:30:04",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:36:29",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:46:30",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-10-14T17:56:30",
+      "gateway_mac": "9c65f96bdeee",
+      "lights": [
+        {
+          "device_mac": "00124b0021b0cf6f",
+          "relay_number": 1,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b002a468815",
+          "relay_number": 2,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0cdf1",
+          "relay_number": 3,
+          "status": "OFF",
+          "status_bool": false
+        },
+        {
+          "device_mac": "00124b0021b0ccf8",
+          "relay_number": 4,
+          "status": "OFF",
+          "status_bool": false
+        }
+      ]
+    }
+  ]
+}

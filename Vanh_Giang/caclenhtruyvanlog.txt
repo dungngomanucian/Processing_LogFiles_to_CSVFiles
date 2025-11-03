@@ -1,0 +1,39 @@
+use GatewayLogs
+
+//Đếm tổng số document trong collection Logs
+db.Logs.countDocuments()
+// Đếm số document có message chứa "Sqlite"
+db.Logs.countDocuments({ message: /Sqlite/i })
+
+//lấy tất cả document mà trường message chứa "Sqlite"
+db.Logs.find({ message: /9c65f94c32f2/i })
+
+//Lấy tất cả giá trị duy nhất (distinct) của field data.Device trong collection Logs
+db.Logs.distinct("data.Device")
+db.Logs.distinct("data.Device").length
+
+//truy vấn tất cả document mà field data.Device có giá trị "9c65f94c32f2"
+db.Logs.find({ "data.Device": "9c65f94c32f2" })
+
+db.Logs.find(
+  { "data.Device": "9c65f94c32f2" },
+  { "data.Device": 1, "data.Cos": 1, "message": 1, "_id": 0 }
+) //Chỉ hiển thị data.Device, data.Cos, và message
+
+//Trả về số lượng log thuộc thiết bị "9c65f94c32f2"
+db.Logs.countDocuments({ "data.Device": "9c65f94c32f2" })
+
+db.Logs.find({
+  $or: [
+    { message: /9c65f94c32f2/i },
+    { "data.Device": "9c65f94c32f2" }
+  ]
+})
+
+//lấy danh sách các thiết bị duy nhất trong khoảng thời gian
+db.Logs.distinct("data.Device", {
+  timestamp: { $regex: /^2025-09-18 00:0[5-9]:|^2025-09-18 00:10:/ }
+}).length
+
+
+
